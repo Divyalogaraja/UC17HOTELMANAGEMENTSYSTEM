@@ -20,6 +20,7 @@
             <a href="#dashboard">Dashboard</a>
             <a href="#analytics">Analytics</a>
             <a href="#bookings">Bookings</a>
+            <a href="#forecast">Occupancy Forecast</a>
         </nav>
     </aside>
 
@@ -107,30 +108,107 @@
                         <td>Arun</td>
                         <td>101</td>
                         <td>24 Dec 2026</td>
-                        <td><span class="status confirmed">Confirmed</span></td>
+                        <td>
+                            <span class="status confirmed">Confirmed</span>
+                        </td>
                     </tr>
 
                     <tr>
                         <td>Priya</td>
                         <td>102</td>
                         <td>25 Dec 2026</td>
-                        <td><span class="status pending">Pending</span></td>
+                        <td>
+                            <span class="status pending">Pending</span>
+                        </td>
                     </tr>
 
                     <tr>
                         <td>Rahul</td>
                         <td>103</td>
                         <td>26 Dec 2026</td>
-                        <td><span class="status confirmed">Confirmed</span></td>
+                        <td>
+                            <span class="status confirmed">Confirmed</span>
+                        </td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
+        <!-- Occupancy Forecasting -->
+        <section class="forecast-section" id="forecast">
+
+            <h2>Occupancy Forecasting</h2>
+
+            <p>
+                Expected room occupancy for the next 7 days
+            </p>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+                    <h3>Monday</h3>
+                    <div class="forecast-bar">
+                        <div class="forecast-fill forecast-65"></div>
+                    </div>
+                    <p>65%</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Tuesday</h3>
+                    <div class="forecast-bar">
+                        <div class="forecast-fill forecast-75"></div>
+                    </div>
+                    <p>75%</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Wednesday</h3>
+                    <div class="forecast-bar">
+                        <div class="forecast-fill forecast-80"></div>
+                    </div>
+                    <p>80%</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Thursday</h3>
+                    <div class="forecast-bar">
+                        <div class="forecast-fill forecast-60"></div>
+                    </div>
+                    <p>60%</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Friday</h3>
+                    <div class="forecast-bar">
+                        <div class="forecast-fill forecast-90"></div>
+                    </div>
+                    <p>90%</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Saturday</h3>
+                    <div class="forecast-bar">
+                        <div class="forecast-fill forecast-95"></div>
+                    </div>
+                    <p>95%</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sunday</h3>
+                    <div class="forecast-bar">
+                        <div class="forecast-fill forecast-85"></div>
+                    </div>
+                    <p>85%</p>
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
 </html>
-
