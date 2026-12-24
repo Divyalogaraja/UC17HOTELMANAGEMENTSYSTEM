@@ -1,13 +1,136 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Hotel Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Hotel Admin Dashboard</h1>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Hotel Admin</h2>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#analytics">Analytics</a>
+            <a href="#bookings">Bookings</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <h1>Admin Dashboard</h1>
+
+            <div class="admin-profile">
+                <span>Admin</span>
+                <span id="currentDate"></span>
+            </div>
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section id="dashboard">
+            <h2>Dashboard Overview</h2>
+
+            <div class="dashboard-cards">
+
+                <div class="card">
+                    <h3>Total Rooms</h3>
+                    <p id="totalRooms">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Bookings</h3>
+                    <p id="totalBookings">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Available Rooms</h3>
+                    <p id="availableRooms">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Revenue</h3>
+                    <p id="totalRevenue">₹0</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Analytics -->
+        <section class="analytics-section" id="analytics">
+            <h2>Analytics</h2>
+
+            <div class="analytics-box">
+                <h3>Booking Analytics</h3>
+                <p>Booking performance overview</p>
+
+                <div class="analytics-bar">
+                    <div class="bar bar-one"></div>
+                    <div class="bar bar-two"></div>
+                    <div class="bar bar-three"></div>
+                    <div class="bar bar-four"></div>
+                </div>
+            </div>
+
+            <div class="analytics-box">
+                <h3>Revenue Overview</h3>
+                <p>Sample revenue data</p>
+                <h2>₹1,25,000</h2>
+            </div>
+        </section>
+
+        <!-- Recent Bookings -->
+        <section class="recent-bookings" id="bookings">
+            <h2>Recent Bookings</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Guest Name</th>
+                        <th>Room</th>
+                        <th>Check-in</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Arun</td>
+                        <td>101</td>
+                        <td>24 Dec 2026</td>
+                        <td><span class="status confirmed">Confirmed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya</td>
+                        <td>102</td>
+                        <td>25 Dec 2026</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Rahul</td>
+                        <td>103</td>
+                        <td>26 Dec 2026</td>
+                        <td><span class="status confirmed">Confirmed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
+
